@@ -8,7 +8,7 @@
 
 ### 🚀 Focus Areas & Featured Work
 - 👁️ **Computer Vision & Biometrics:** Developed binary image classification and face anti-spoofing pipelines using PyTorch, OpenCV, and NumPy.
-- 🧠 **Deep Learning & Optimization:** Engineered neural network architectures and predictive models for Nash equilibria in non-cooperative games (`Optimization-and-Deep-Learning`).
+- 🧠 **Deep Learning & Optimization:** Engineered neural network architectures and predictive models.
 - 📊 **Data Science & Visual Analytics:** Multivariate statistical analysis (PCA, MCA) and interactive data visualizations with D3.js.
 - 🎮 **3D Graphics & Simulation:** Real-time 3D rendering in C++/OpenGL and interactive visualizers illustrating 2D convolution kernels.
 
