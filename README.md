@@ -1,48 +1,52 @@
-## Hi there 👋
+### Hi there, I'm Asma! 👋
 
-### Salut, moi c'est Asma ! 👋
+**Computer Science & Data Science Student** specializing in **Artificial Intelligence, Computer Vision, and Deep Learning**. I build end-to-end machine learning pipelines, image classification systems, and optimization models—turning theoretical research into working code.
 
-Étudiante en **Informatique & Data Science**, passionnée par l'intelligence artificielle, l'optimisation combinatoire, la visualisation de données et le développement logiciel.
-
----
-
-### 🚀 Ce que je fais en ce moment
-- 🧠 **IA & Machine Learning :** Réseaux de neurones, vision par ordinateur (anti-spoofing), théorie des jeux non coopératifs et algorithmes évolutionnaires.
-- 📊 **Data Science & Visualisation :** Analyse multivariée (ACP/AFC) et graphiques interactifs avec D3.js.
-- 🎮 **Graphisme 3D & Jeux :** Rendu 3D en C++/OpenGL et prototypage de jeux éducatifs.
-- ⚙️ **Systèmes & Compilateurs :** Conception de compilateurs (C/C++, Flex/Bison) et programmation concurrente en Java.
+🎯 **Currently seeking opportunities (Internships / Junior Roles) in AI, Machine Learning, or Computer Vision.**
 
 ---
 
-### 🛠️ Technologies & Outils
+### 🚀 Focus Areas & Featured Work
+- 👁️ **Computer Vision & Biometrics:** Built binary image classification and face anti-spoofing pipelines using PyTorch, OpenCV, and NumPy.
+- 🧠 **Deep Learning & Optimization:** Explored neural network architectures, backpropagation, and predictive modeling for Nash equilibria in non-cooperative games (`Optimization-and-Deep-Learning`).
+- 📊 **Data Science & Visual Analytics:** Multivariate statistical analysis (PCA, MCA) and interactive data visualizations with D3.js.
+- 🎮 **3D Graphics & Simulation:** Real-time 3D rendering in C++/OpenGL and interactive educational prototypes illustrating 2D convolution kernels.
 
-**Langages**
+---
+
+### 🛠️ Tech Stack
+
+**AI, Deep Learning & Computer Vision**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Programming Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Data, IA & Graphisme**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white)
+**Tools & Environments**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white)
 
 ---
 
-### 📊 Statistiques GitHub
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asmatouafek&show_icons=true&theme=tokyonight" alt="Statistiques GitHub d'Asma" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmatouafek&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=asmatouafek&show_icons=true&theme=tokyonight" alt="Asma's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmatouafek&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
 </p>
 
 ---
 
-### 📫 Me contacter
-- 💼 **LinkedIn :** [Ton profil LinkedIn](https://linkedin.com/in/ton-profil)
-- 📧 **Email :** ton.email@exemple.com
+### 📫 Let's Connect
+- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+- 📧 **Email:** your.email@example.com
