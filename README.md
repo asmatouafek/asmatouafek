@@ -48,5 +48,5 @@
 ---
 
 ### 📫 Let's Connect
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- 📧 **Email:** your.email@example.com
+- 💼 **LinkedIn:**https://github.com/asmatouafek
+- 📧 **Email:** touafekasma01@example.com
