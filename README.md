@@ -1,16 +1,16 @@
 ### Hi there, I'm Asma! 👋
 
-**Computer Science & Data Science Student** specializing in **Artificial Intelligence, Computer Vision, and Deep Learning**. I build end-to-end machine learning pipelines, image classification systems, and optimization models—turning theoretical research into working code.
+**AI & Computer Vision Engineer** specializing in **Deep Learning, Image Processing, and Mathematical Optimization**. I design and build end-to-end machine learning pipelines, visual recognition systems, and predictive models—turning complex algorithms into production-ready code.
 
-🎯 **Currently seeking opportunities (Internships / Junior Roles) in AI, Machine Learning, or Computer Vision.**
+🎯 **Open to opportunities in Artificial Intelligence, Machine Learning, and Computer Vision.**
 
 ---
 
 ### 🚀 Focus Areas & Featured Work
-- 👁️ **Computer Vision & Biometrics:** Built binary image classification and face anti-spoofing pipelines using PyTorch, OpenCV, and NumPy.
-- 🧠 **Deep Learning & Optimization:** Explored neural network architectures, backpropagation, and predictive modeling for Nash equilibria in non-cooperative games (`Optimization-and-Deep-Learning`).
+- 👁️ **Computer Vision & Biometrics:** Developed binary image classification and face anti-spoofing pipelines using PyTorch, OpenCV, and NumPy.
+- 🧠 **Deep Learning & Optimization:** Engineered neural network architectures and predictive models for Nash equilibria in non-cooperative games (`Optimization-and-Deep-Learning`).
 - 📊 **Data Science & Visual Analytics:** Multivariate statistical analysis (PCA, MCA) and interactive data visualizations with D3.js.
-- 🎮 **3D Graphics & Simulation:** Real-time 3D rendering in C++/OpenGL and interactive educational prototypes illustrating 2D convolution kernels.
+- 🎮 **3D Graphics & Simulation:** Real-time 3D rendering in C++/OpenGL and interactive visualizers illustrating 2D convolution kernels.
 
 ---
 
